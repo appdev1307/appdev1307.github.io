@@ -1,0 +1,4 @@
+# app-ads.txt for MaiHoaPho (developer site: appdev1307.github.io)
+# Add one line per ad network when ads are enabled, exactly as given by the network.
+# AppLovin: copy the line(s) from the AppLovin dashboard / app-ads.txt documentation, e.g.
+#   applovin.com, <your AppLovin ID>, DIRECT
