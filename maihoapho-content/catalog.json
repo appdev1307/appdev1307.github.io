@@ -1,0 +1,1376 @@
+{
+ "version": 1,
+ "books": [
+  {
+   "id": "maihoapho",
+   "title": "Mai Hoa Phổ",
+   "treeLevel": 3,
+   "chapters": [
+    {
+     "title": "Bình phong mã phá Đương đầu pháo",
+     "sections": [
+      {
+       "title": "Phá Xe Tuần Hà Ăn Tốt Bắt Tượng",
+       "parts": [
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_p1"
+        },
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_p2"
+        },
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_part4"
+        },
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_part5"
+        },
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_part6"
+        },
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_part7"
+        },
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_part8"
+        },
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_part9"
+        },
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_part10"
+        },
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_part11"
+        },
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_part12"
+        },
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_part13"
+        },
+        {
+         "file": "pha_xe_tuan_ha_an_tot_bat_tuong_part14"
+        }
+       ]
+      },
+      {
+       "title": "Phá Pháo Ăn Tượng Sau Đó Lên Mã Lộ 3",
+       "parts": [
+        {
+         "file": "pha_phao_an_tuong_sau_do_len_ma_lo_ba_part1"
+        },
+        {
+         "file": "pha_phao_an_tuong_sau_do_len_ma_lo_ba_part2"
+        },
+        {
+         "file": "pha_phao_an_tuong_sau_do_len_ma_lo_ba_part5"
+        },
+        {
+         "file": "pha_phao_an_tuong_sau_do_len_ma_lo_ba_part6"
+        },
+        {
+         "file": "pha_phao_an_tuong_sau_do_len_ma_lo_ba_part7"
+        },
+        {
+         "file": "pha_phao_an_tuong_sau_do_len_ma_lo_ba_part8"
+        },
+        {
+         "file": "pha_phao_an_tuong_sau_do_len_ma_lo_ba_part9"
+        },
+        {
+         "file": "pha_phao_an_tuong_sau_do_len_ma_lo_ba_part11"
+        },
+        {
+         "file": "pha_phao_an_tuong_sau_do_len_ma_lo_ba_part12"
+        },
+        {
+         "file": "pha_phao_an_tuong_sau_do_len_ma_lo_ba_part13"
+        }
+       ]
+      },
+      {
+       "title": "Phá Pháo Bắt Tượng Đổi Sĩ Mã Bên Phải",
+       "parts": [
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part1"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part2"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part3"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part4"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part5"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part6"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part7"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part8"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part9"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part11"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part12"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part13"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part14"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part15"
+        },
+        {
+         "file": "pha_phao_bat_tuong_doi_si_ma_ben_phai_part16"
+        }
+       ]
+      },
+      {
+       "title": "Thoái Pháo Phá Xe Tuần Hà Tiến Tốt Đổi Tốt",
+       "parts": [
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part1"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part2"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part3"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part4"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part5"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part6"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part7"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part8"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part9"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part10"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part11"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part12"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part13"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part14"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part16"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part17"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part18"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part19"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part20"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part22"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part23"
+        },
+        {
+         "file": "thoai_phao_pha_xe_tuan_ha_tien_tot_doi_tot_part24"
+        }
+       ]
+      },
+      {
+       "title": "Thoái Pháo Hoành Xa Phá Tuần Hà Xa Biên Mã",
+       "parts": [
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part1"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part2"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part3"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part4"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part6"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part7"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part8"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part9"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part10"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part11"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part12"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part13"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part14"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part15"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part16"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part17"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part18"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part20"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part21"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part22"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part24"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part25"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part26"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part27"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part28"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part30"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part31"
+        },
+        {
+         "file": "thoai_phao_hoanh_xa_pha_tuan_ha_xa_bien_ma_part33"
+        }
+       ]
+      },
+      {
+       "title": "Thoái Pháo Phá Xe Vượt Hà Ăn Tốt",
+       "parts": [
+        {
+         "file": "thoai_phao_pha_xe_vuot_ha_an_tot_part2"
+        },
+        {
+         "file": "thoai_phao_pha_xe_vuot_ha_an_tot_part3"
+        },
+        {
+         "file": "thoai_phao_pha_xe_vuot_ha_an_tot_part5"
+        },
+        {
+         "file": "thoai_phao_pha_xe_vuot_ha_an_tot_part7"
+        },
+        {
+         "file": "thoai_phao_pha_xe_vuot_ha_an_tot_part8"
+        },
+        {
+         "file": "thoai_phao_pha_xe_vuot_ha_an_tot_part9"
+        }
+       ]
+      },
+      {
+       "title": "Lên Tượng Tiến Mã Phá Quá Hà Xa Biên Mã",
+       "parts": [
+        {
+         "file": "len_tuong_tien_ma_pha_qua_ha_xa_bien_ma_p1"
+        },
+        {
+         "file": "len_tuong_tien_ma_pha_qua_ha_xa_bien_ma_p2"
+        },
+        {
+         "file": "len_tuong_tien_ma_pha_qua_ha_xa_bien_ma_p3"
+        },
+        {
+         "file": "len_tuong_tien_ma_pha_qua_ha_xa_bien_ma_p4"
+        },
+        {
+         "file": "len_tuong_tien_ma_pha_qua_ha_xa_bien_ma_p5"
+        },
+        {
+         "file": "len_tuong_tien_ma_pha_qua_ha_xa_bien_ma_p6"
+        }
+       ]
+      },
+      {
+       "title": "Tiến Mã Tiến Tam Binh Phá Trực Hoành Xa Biên Mã",
+       "parts": [
+        {
+         "file": "tien_ma_tien_tam_binh_pha_truc_hoanh_xa_bien_ma_p1"
+        },
+        {
+         "file": "tien_ma_tien_tam_binh_pha_truc_hoanh_xa_bien_ma_p2"
+        },
+        {
+         "file": "tien_ma_tien_tam_binh_pha_truc_hoanh_xa_bien_ma_p4"
+        },
+        {
+         "file": "tien_ma_tien_tam_binh_pha_truc_hoanh_xa_bien_ma_p5"
+        },
+        {
+         "file": "tien_ma_tien_tam_binh_pha_truc_hoanh_xa_bien_ma_p6"
+        },
+        {
+         "file": "tien_ma_tien_tam_binh_pha_truc_hoanh_xa_bien_ma_p7"
+        },
+        {
+         "file": "tien_ma_tien_tam_binh_pha_truc_hoanh_xa_bien_ma_p8"
+        },
+        {
+         "file": "tien_ma_tien_tam_binh_pha_truc_hoanh_xa_bien_ma_p9"
+        },
+        {
+         "file": "tien_ma_tien_tam_binh_pha_truc_hoanh_xa_bien_ma_p10"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Đương Đầu Pháo Phá Quá Cung Pháo",
+     "sections": [
+      {
+       "title": "Xe Hoành Phá Pháo Trái Bình Lộ 7 Bắt Mã",
+       "parts": [
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p1"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p2"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p3"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p5"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p6"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p7"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p9"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p10"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p11"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p12"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p13"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p14"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p15"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p17"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p18"
+        },
+        {
+         "file": "xe_hoanh_pha_tuan_ha_xa_binh_7_bat_ma_p19"
+        }
+       ]
+      },
+      {
+       "title": "Hoành Xa Giáp Mã Phá Quá Cung Pháo",
+       "parts": [
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p1"
+        },
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p2"
+        },
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p3"
+        },
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p4"
+        },
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p5"
+        },
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p6"
+        },
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p8"
+        },
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p9"
+        },
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p10"
+        },
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p11"
+        },
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p12"
+        },
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p13"
+        },
+        {
+         "file": "hoanh_xa_giap_ma_pha_qua_cung_phap_p14"
+        }
+       ]
+      },
+      {
+       "title": "Lên Xe Thoái Pháo Phá Pháo 8 Qua Hà",
+       "parts": [
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p1"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p2"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p3"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p4"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p5"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p6"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p7"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p8"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p9"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p10"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p11"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p12"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p13"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p14"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p15"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p16"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p17"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p18"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p19"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p20"
+        },
+        {
+         "file": "len_xe_thoai_phao_pha_phao_8_qua_ha_p21"
+        }
+       ]
+      },
+      {
+       "title": "Lên Xe Phá Xe Qua Hà Ăn Tốt Đè Mã",
+       "parts": [
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part1"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part2"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part3"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part4"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part5"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part6"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part7"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part8"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part10"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part11"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part12"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part13"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part14"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part15"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part16"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part17"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part20"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part21"
+        },
+        {
+         "file": "len_xe_pha_xe_qua_ha_an_to_de_ma_part22"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Đương Đầu Pháo Phá Chuyển Giác Mã",
+     "sections": [
+      {
+       "title": "Bắt Tốt Đầu Đè Mã Phá Lên Sĩ Phải",
+       "parts": [
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_phai_part1"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_phai_part2"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_phai_part3"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_phai_part5"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_phai_part6"
+        }
+       ]
+      },
+      {
+       "title": "Bắt Tốt Đầu Đè Mã Phá Lên Sĩ Trái Đổi Pháo",
+       "parts": [
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_doi_phao_part1"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_doi_phao_part2"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_doi_phao_part3"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_doi_phao_part4"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_doi_phao_part5"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_doi_phao_part6"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_doi_phao_part7"
+        }
+       ]
+      },
+      {
+       "title": "Bắt Tốt Đầu Đè Mã Phá Lên Sĩ Trái Bình Pháo",
+       "parts": [
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_binh_phao_part1"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_binh_phao_part2"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_binh_phao_part3"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_binh_phao_part4"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_binh_phao_part5"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_binh_phao_part7"
+        },
+        {
+         "file": "bat_tot_dau_de_ma_pha_len_si_trai_binh_phao_part8"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Thuận thủ pháo trực Xa công hoành Xa",
+     "sections": [
+      {
+       "title": "Tuần Hà Pháo Công Hoành Xa",
+       "parts": [
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_part1"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_part2"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_part3"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_part5"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_part6"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_part7"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_part8"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_part9"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_part10"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_part11"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_part12"
+        }
+       ]
+      },
+      {
+       "title": "Tuần Hà Pháo Công Hoành Xa Thoái Rồi Tiến",
+       "parts": [
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_thoai_roi_tien_part1"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_thoai_roi_tien_part2"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_thoai_roi_tien_part3"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_thoai_roi_tien_part4"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_thoai_roi_tien_part5"
+        }
+       ]
+      },
+      {
+       "title": "Tuần Hà Pháo Công Hoành Xa Kỵ Hà Chặn Pháo",
+       "parts": [
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_ky_ha_chan_phao_p1"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_ky_ha_chan_phao_p2"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_ky_ha_chan_phao_p3"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_ky_ha_chan_phao_p5"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_ky_ha_chan_phao_p6"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_ky_ha_chan_phao_p8"
+        }
+       ]
+      },
+      {
+       "title": "Tuần Hà Pháo Công Hoành Xa Tái Đĩnh Biên Binh",
+       "parts": [
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_tai_dinh_bien_binh_p1"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_tai_dinh_bien_binh_p2"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_tai_dinh_bien_binh_p3"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_tai_dinh_bien_binh_p4"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_tai_dinh_bien_binh_p5"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_tai_dinh_bien_binh_p6"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_tai_dinh_bien_binh_p7"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_tai_dinh_bien_binh_p8"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_tai_dinh_bien_binh_p9"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_tai_dinh_bien_binh_p10"
+        },
+        {
+         "file": "tuan_ha_phao_cong_hoanh_xa_tai_dinh_bien_binh_p11"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Thuận thủ pháo hoành Xa công trực Xa",
+     "sections": [
+      {
+       "title": "Công Trực Xa Quá Hà Áp Mã Sĩ Giác Pháo",
+       "parts": [
+        {
+         "file": "cong_truc_xa_qua_ha_ap_ma_si_giac_phao_p1"
+        },
+        {
+         "file": "cong_truc_xa_qua_ha_ap_ma_si_giac_phao_p2"
+        },
+        {
+         "file": "cong_truc_xa_qua_ha_ap_ma_si_giac_phao_p3"
+        },
+        {
+         "file": "cong_truc_xa_qua_ha_ap_ma_si_giac_phao_p4"
+        },
+        {
+         "file": "cong_truc_xa_qua_ha_ap_ma_si_giac_phao_p5"
+        },
+        {
+         "file": "cong_truc_xa_qua_ha_ap_ma_si_giac_phao_p6"
+        },
+        {
+         "file": "cong_truc_xa_qua_ha_ap_ma_si_giac_phao_p7"
+        },
+        {
+         "file": "cong_truc_xa_qua_ha_ap_ma_si_giac_phao_p8"
+        },
+        {
+         "file": "cong_truc_xa_qua_ha_ap_ma_si_giac_phao_p9"
+        },
+        {
+         "file": "cong_truc_xa_qua_ha_ap_ma_si_giac_phao_p10"
+        },
+        {
+         "file": "cong_truc_xa_qua_ha_ap_ma_si_giac_phao_p11"
+        }
+       ]
+      },
+      {
+       "title": "Công Trực Xa Thủ Hà Khẩu Đỉnh Binh Đoái Tốt",
+       "parts": [
+        {
+         "file": "cong_truc_xa_thu_ha_khau_dinh_binh_doai_tot_p1"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_khau_dinh_binh_doai_tot_p2"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_khau_dinh_binh_doai_tot_p3"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_khau_dinh_binh_doai_tot_p4"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_khau_dinh_binh_doai_tot_p5"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_khau_dinh_binh_doai_tot_p6"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_khau_dinh_binh_doai_tot_p7"
+        }
+       ]
+      },
+      {
+       "title": "Công Trực Xa Thủ Hà Tái Bổ Sĩ Giác Pháo",
+       "parts": [
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p1"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p2"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p3"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p4"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p5"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p6"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p7"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p8"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p9"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p10"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p11"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p12"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p13"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p14"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p15"
+        },
+        {
+         "file": "cong_truc_xa_thu_ha_tai_bo_si_giac_phao_p16"
+        }
+       ]
+      },
+      {
+       "title": "Tốt Biên Mã Biên Công Lên Sĩ Trái",
+       "parts": [
+        {
+         "file": "tot_bien_ma_bien_cong_len_si_trai_p1"
+        },
+        {
+         "file": "tot_bien_ma_bien_cong_len_si_trai_p2"
+        },
+        {
+         "file": "tot_bien_ma_bien_cong_len_si_trai_p3"
+        },
+        {
+         "file": "tot_bien_ma_bien_cong_len_si_trai_p4"
+        },
+        {
+         "file": "tot_bien_ma_bien_cong_len_si_trai_p5"
+        },
+        {
+         "file": "tot_bien_ma_bien_cong_len_si_trai_p6"
+        },
+        {
+         "file": "tot_bien_ma_bien_cong_len_si_trai_p7"
+        }
+       ]
+      },
+      {
+       "title": "Pháo Trái Qua Hà Công Lên Mã Biên Ra Xe",
+       "parts": [
+        {
+         "file": "phao_trai_qua_ha_cong_len_ma_bien_ra_xe_p1"
+        },
+        {
+         "file": "phao_trai_qua_ha_cong_len_ma_bien_ra_xe_p2"
+        },
+        {
+         "file": "phao_trai_qua_ha_cong_len_ma_bien_ra_xe_p3"
+        },
+        {
+         "file": "phao_trai_qua_ha_cong_len_ma_bien_ra_xe_p4"
+        },
+        {
+         "file": "phao_trai_qua_ha_cong_len_ma_bien_ra_xe_p5"
+        },
+        {
+         "file": "phao_trai_qua_ha_cong_len_ma_bien_ra_xe_p6"
+        },
+        {
+         "file": "phao_trai_qua_ha_cong_len_ma_bien_ra_xe_p7"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Đương đầu pháo đối Liệt thủ pháo",
+     "sections": [
+      {
+       "title": "Tuần Hà Xa Công Xa Thủ Hà Khẩu Đoái Tốt",
+       "parts": [
+        {
+         "file": "tuan_ha_xa_cong_xa_thu_ha_khau_doai_tot_p1"
+        },
+        {
+         "file": "tuan_ha_xa_cong_xa_thu_ha_khau_doai_tot_p2"
+        },
+        {
+         "file": "tuan_ha_xa_cong_xa_thu_ha_khau_doai_tot_p3"
+        },
+        {
+         "file": "tuan_ha_xa_cong_xa_thu_ha_khau_doai_tot_p4"
+        },
+        {
+         "file": "tuan_ha_xa_cong_xa_thu_ha_khau_doai_tot_p5"
+        },
+        {
+         "file": "tuan_ha_xa_cong_xa_thu_ha_khau_doai_tot_p6"
+        },
+        {
+         "file": "tuan_ha_xa_cong_xa_thu_ha_khau_doai_tot_p7"
+        },
+        {
+         "file": "tuan_ha_xa_cong_xa_thu_ha_khau_doai_tot_p8"
+        },
+        {
+         "file": "tuan_ha_xa_cong_xa_thu_ha_khau_doai_tot_p9"
+        },
+        {
+         "file": "tuan_ha_xa_cong_xa_thu_ha_khau_doai_tot_p10"
+        },
+        {
+         "file": "tuan_ha_xa_cong_xa_thu_ha_khau_doai_tot_p11"
+        }
+       ]
+      },
+      {
+       "title": "Công Xe Phải Thủ Hà Sau Lên Mã Bắt Xe",
+       "parts": [
+        {
+         "file": "cong_xe_phai_thu_ha_sau_len_ma_bat_xe_p1"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_len_ma_bat_xe_p2"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_len_ma_bat_xe_p3"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_len_ma_bat_xe_p4"
+        }
+       ]
+      },
+      {
+       "title": "Công Xe Phải Thủ Hà Sau Bình Pháo Đổi Xe",
+       "parts": [
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p1"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p2"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p3"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p4"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p5"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p6"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p7"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p8"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p9"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p10"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p11"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p12"
+        },
+        {
+         "file": "cong_xe_phai_thu_ha_sau_binh_phao_doi_xe_p13"
+        }
+       ]
+      },
+      {
+       "title": "Công Xe Phải Qua Hà Sau Bình Xe Đổi Pháo",
+       "parts": [
+        {
+         "file": "cong_xe_phai_qua_ha_sau_binh_xe_doi_phao_p1"
+        },
+        {
+         "file": "cong_xe_phai_qua_ha_sau_binh_xe_doi_phao_p2"
+        },
+        {
+         "file": "cong_xe_phai_qua_ha_sau_binh_xe_doi_phao_p3"
+        },
+        {
+         "file": "cong_xe_phai_qua_ha_sau_binh_xe_doi_phao_p4"
+        },
+        {
+         "file": "cong_xe_phai_qua_ha_sau_binh_xe_doi_phao_p5"
+        },
+        {
+         "file": "cong_xe_phai_qua_ha_sau_binh_xe_doi_phao_p6"
+        }
+       ]
+      },
+      {
+       "title": "Công Tiến Xe Phải Bình Pháo Đổi Xe",
+       "parts": [
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p1"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p2"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p3"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p4"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p5"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p6"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p7"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p9"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p10"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p11"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p12"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p13"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p14"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p15"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p16"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p17"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p18"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p19"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p20"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p21"
+        },
+        {
+         "file": "cong_tien_xe_phai_binh_phao_doi_xe_p22"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "goodgame",
+   "title": "Những nước cờ hay",
+   "treeLevel": 1,
+   "chapters": [
+    {
+     "title": "Những nước cờ hay",
+     "sections": [
+      {
+       "title": "Những nước cờ hay",
+       "parts": [
+        {
+         "file": "thuan_phao_truc_xa_doi_hoanh_xa",
+         "title": "Thuận pháo trực xe đối hoành xe - Hồ Vinh Hoa vs Lưu Kiện"
+        },
+        {
+         "file": "tien_nhan_chi_lo_doi_khoi_ma",
+         "title": "Tiên nhân chỉ lộ đối khởi mã - Vương Gia Lương vs Hồ Vinh Hoa"
+        },
+        {
+         "file": "Khoi_ma_cuc_doi_dam_tot",
+         "title": "Khởi mã cục đối đấm tốt - Liễu Đại Hoa vs Từ Thiên Lợi"
+        },
+        {
+         "file": "trung_phao_qua_ha_xe_doi_binh_phong_ma_binh_phao_doi_xe",
+         "title": "Trung pháo quá hà xe đối bình phong mã bình pháo đổi xe - Dương Quan Lân vs Hồ Vinh Hoa"
+        },
+        {
+         "file": "khoi_cuc_doi_binh_phao_no_tot",
+         "title": "Khởi binh cục đổi pháo nổ tốt - Liễu Đại Hoa vs Dương Quan Lân"
+        },
+        {
+         "file": "phi_tuong_cuc_doi_qua_cung_phao",
+         "title": "Phi tượng cục đối quá cung pháo - Liễu Đại Hoa vs Hồ Vinh Hoa"
+        },
+        {
+         "file": "trung_phao_qua_ha_xe_tien_ma_bien_doi_binh_phong_ma_binh_phao_doi_xe",
+         "title": "Trung pháo quá hà xe tiến mã biên đối bình phong mã bình pháo đổi xe - Dương Quan Lân vs Liễu Đại Hoa"
+        },
+        {
+         "file": "trung_phao_qua_ha_xe_that_lot_ma_doi_binh_phong_ma_binh_phao_doi_xe",
+         "title": "Trung pháo quá hà xe thất lộ mã đối bình phong mã bình pháo đổi xe - Hồ Vinh Hoa vs Dương Quan Lân"
+        },
+        {
+         "file": "trung_phao_that_lo_ma_qua_ha_xe_cao_ta_phao_chong_binh_phong_ma_ta_ma_ban_ha",
+         "title": "Trung pháo thất lộ mã quá hà xe cao tả pháo chống bình phong mã tả mã bàn hà - Lưu Kiện vs Cam Dịch Hộ"
+        },
+        {
+         "file": "khoi_binh_cuc_chong_binh_phao_no_tot",
+         "title": "Khởi binh cục chống bình pháo nổ tốt - Hồ Vinh Hoa vs Liễu Đại Hoa"
+        },
+        {
+         "file": "trung_phao_hoanh_xe_that_lo_ma_chong_binh_phong_ma_huu_phao_qua_ha",
+         "title": "Trung pháo hoành xe thất lộ mã chống bình phong mã hữu pháo quá hà - Dương Quan Lân vs Liễu Đại Hoa"
+        },
+        {
+         "file": "phao_dau_chong_binh_phong_ma_song_phao_qua_ha",
+         "title": "Pháo đầu chống bình phong mã song pháo quá hà - Hồ Vinh Hoa vs Liễu Đại Hoa"
+        },
+        {
+         "file": "si_giac_phao_hau_hoan_trung_phao_chong_don_de_ma",
+         "title": "Sĩ giác pháo hậu hoàn trung pháo chống đơn đề mã - Lý Lai Quần vs Triệu Như Quyền"
+        },
+        {
+         "file": "thuan_thu_phao_truc_xe_chong_hoanh_xe",
+         "title": "Thuận thủ pháo trực xe chống hoành xe - Dương Quan Lân vs Hồ Vinh Hoa"
+        },
+        {
+         "file": "phi_tuong_cuc_chong_kim_cau_phao",
+         "title": "Phi tượng cục chống kim câu pháo - Lý Lai Quần vs Hồ Vinh Hoa"
+        },
+        {
+         "file": "duong_dau_phao_qua_ha_xe_that_lo_ma_chong_binh_phong_ma_binh_phao_doi_xe_cao_xe_bao_ma",
+         "title": "Đương đầu pháo quá hà xe thất lộ mã chống bình phong mã bình pháo đổi xe cao xe bảo mã - Dương Quan Lân vs Liễu Đại Hoa"
+        },
+        {
+         "file": "phap_dau_chong_tam_bo_ho",
+         "title": "Pháo đầu chống tam bộ hổ - Liễu Đại Hoa vs Dương Quan Lân"
+        },
+        {
+         "file": "phao_dau_chong_phan_cung_ma",
+         "title": "Pháo đầu chống phản cung mã - Lý Lai Quần vs Hồ Vinh Hoa"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quattrungbi",
+   "title": "Quất Trung Bí",
+   "treeLevel": 3,
+   "chapters": [
+    {
+     "title": "Đắc Tiên",
+     "sections": [
+      {
+       "title": "Thuận Pháo Hoành Xa Phá Trực Xa Phí Mã Cục",
+       "parts": [
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p1"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p2"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p3"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p4"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p5"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p6"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p7"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p8"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p9"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p10"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p11"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p12"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_phi_ma_cuc_p13"
+        }
+       ]
+      },
+      {
+       "title": "Thuận Pháo Hoành Xa Phá Trực Xa Tiện Thượng Mã Khí Mã Cục",
+       "parts": [
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_tien_thuong_ma_khi_ma_cuc_p1"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_tien_thuong_ma_khi_ma_cuc_p2"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_tien_thuong_ma_khi_ma_cuc_p3"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_tien_thuong_ma_khi_ma_cuc_p4"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_tien_thuong_ma_khi_ma_cuc_p5"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_tien_thuong_ma_khi_ma_cuc_p6"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_tien_thuong_ma_khi_ma_cuc_p7"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_tien_thuong_ma_khi_ma_cuc_p8"
+        }
+       ]
+      },
+      {
+       "title": "Thuận Pháo Hoành Xa Phá Trực Xa Bất Thực Khí Mã Cục",
+       "parts": [
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_bat_thuc_khi_ma_cuc_p1"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_bat_thuc_khi_ma_cuc_p2"
+        },
+        {
+         "file": "thuan_phao_hoanh_xa_pha_truc_xa_bat_thuc_khi_ma_cuc_p3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "pro": true,
+   "freeParts": 1
+  }
+ ]
+}
