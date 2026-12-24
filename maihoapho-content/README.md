@@ -8,21 +8,25 @@ Downloadable content for the MaiHoaPho iOS app, served by GitHub Pages at
 
 ## Layout
 ```
-catalog.json            full catalog (all books), same format as the app's bundled catalog.json
+catalog.json            catalog for app 1.4 and older (no file with a "FEN:" line)
+catalog2.json           full catalog for app 1.5 and later (also handicap games and endgames)
 files/<name>            NEW game files only (not shipped inside the app)
 tools/bundled_files.txt files already inside the current app build - never re-upload them
 tools/check_catalog.py  validator - run before every publish
 ```
 
 ## How the app uses it
-1. On launch the app downloads `catalog.json`.
+1. On launch the app downloads `catalog2.json` (app 1.4 and older: `catalog.json`).
 2. If its `version` is higher than the app's, the app downloads **only the files it does not have yet**
    (not in the app bundle, not downloaded before) from `files/`.
 3. When every file is available, the new catalog becomes active at the **next launch**.
 
 ## Publish new content
 1. Add the new game files to `files/` (header, `Start`, one move pair per line, `End`).
-2. Edit `catalog.json`:
+   Another start position: add a line `FEN: <position> w` before `Start`
+   (upper case = side that moves first, its home row is the last row).
+2. Edit `catalog2.json`, and `catalog.json` too if the new files have no `FEN:` line
+   (keep the version of `catalog2.json` higher than the one of `catalog.json`):
    - add parts / sections / chapters, or a new book **at the end of `books`** (never reorder or remove books),
    - Pro: `"pro": true` + `"freeParts": N` on the book or on a section,
    - **increase `version` by 1**.
