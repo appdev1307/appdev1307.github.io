@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "books": [
   {
    "id": "maihoapho",
@@ -4435,7 +4435,13 @@
        "parts": [
         {
          "file": "ttnt_288_liem_thu_tuoc_dia_p1"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 288: Liễm Thủ Tước Địa (biến 2)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_288_liem_thu_tuoc_dia_p2"
         }
@@ -4614,7 +4620,13 @@
        "parts": [
         {
          "file": "ttnt_307_bat_khu_benh_can_p1"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 307: Bạt Khứ Bệnh Căn (biến 2)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_307_bat_khu_benh_can_p2"
         }
@@ -4653,7 +4665,13 @@
        "parts": [
         {
          "file": "ttnt_312_ma_khieu_tieu_ke_p1"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 312: Mã Khiêu Tiêu Kê (biến 2)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_312_ma_khieu_tieu_ke_p2"
         }
@@ -4818,7 +4836,13 @@
        "parts": [
         {
          "file": "ttnt_332_xa_ma_doanh_mon_p1"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 332: Xa Mã Doanh Môn (biến 2)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_332_xa_ma_doanh_mon_p2"
         }
@@ -4830,7 +4854,13 @@
        "parts": [
         {
          "file": "ttnt_333_tiet_chi_thich_ly_p1"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 333: Tiệt Chỉ Thích Lý (biến 2)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_333_tiet_chi_thich_ly_p2"
         }
@@ -4860,7 +4890,13 @@
        "parts": [
         {
          "file": "ttnt_336_uong_cap_tri_ngu_p1"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 336: Ương Cập Trì Ngư (biến 2)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_336_uong_cap_tri_ngu_p2"
         }
@@ -4908,16 +4944,40 @@
        "parts": [
         {
          "file": "ttnt_341_binh_ma_xam_canh_p1"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 341: Binh Mã Xâm Cảnh (biến 2)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_341_binh_ma_xam_canh_p2"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 341: Binh Mã Xâm Cảnh (biến 3)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_341_binh_ma_xam_canh_p3"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 341: Binh Mã Xâm Cảnh (biến 4)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_341_binh_ma_xam_canh_p4"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 341: Binh Mã Xâm Cảnh (biến 5)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_341_binh_ma_xam_canh_p5"
         }
@@ -4974,10 +5034,22 @@
        "parts": [
         {
          "file": "ttnt_347_trieu_da_tong_khach_p1"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 347: Triều Dã Tòng Khách (biến 2)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_347_trieu_da_tong_khach_p2"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 347: Triều Dã Tòng Khách (biến 3)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_347_trieu_da_tong_khach_p3"
         }
@@ -5336,7 +5408,13 @@
        "parts": [
         {
          "file": "ttnt_392_khu_ho_li_son_p1"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 392: Khu Hổ Li Sơn (biến 2)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_392_khu_ho_li_son_p2"
         }
@@ -5456,7 +5534,13 @@
        "parts": [
         {
          "file": "ttnt_409_dac_that_huu_bien_p1"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 409: Đắc Thất Hữu Biến (biến 2)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_409_dac_that_huu_bien_p2"
         }
@@ -5477,7 +5561,13 @@
        "parts": [
         {
          "file": "ttnt_411_uy_tran_hoa_y_p1"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 411: Uy Trấn Hoa Y (biến 2)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_411_uy_tran_hoa_y_p2"
         }
@@ -5507,7 +5597,13 @@
        "parts": [
         {
          "file": "ttnt_414_thu_tinh_dai_thoi_p1"
-        },
+        }
+       ]
+      },
+      {
+       "title": "Ván 414: Thủ Tĩnh Đãi Thời (biến 2)",
+       "freeParts": 0,
+       "parts": [
         {
          "file": "ttnt_414_thu_tinh_dai_thoi_p2"
         }
