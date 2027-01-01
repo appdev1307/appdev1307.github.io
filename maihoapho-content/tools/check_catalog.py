@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate catalog.json and catalog2.json before publishing.
 
-Usage:  python3 tools/check_catalog.py
+Usage:  python3 tools/check_catalog.py [--readable FOLDER]
 Checks:
   - JSON structure (books / chapters / sections / parts)
   - book ids unique, file names unique and safe (no "/" or "..")
@@ -15,10 +15,17 @@ Checks:
     because phones never download the same file name again
   - catalog.json (app 1.4 and older) lists no file with a "FEN:" start position
   - catalog2.json (app 1.5 and later): "FEN:" lines are well formed, a file may then have no moves
+  - encrypted Premium files: the name ends with "_k" and the number of the key in the file, only in catalog2.json, and when
+    one Premium file is encrypted, all are (except those inside the app)
+
+This public folder has no key, so what is inside an encrypted file is not checked here. The AI program has the key. It gives
+this script a folder with readable copies, and then the moves of those files are checked too.
 """
 import hashlib, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MAGIC = b'\xffMHP\x01'       # an encrypted file: MAGIC, key number, 12 bytes nonce, the encrypted text, 16 bytes tag
+READABLE = sys.argv[sys.argv.index('--readable') + 1] if '--readable' in sys.argv else None
 errors = []
 
 def err(msg):
@@ -59,6 +66,7 @@ with open(os.path.join(ROOT, 'tools', 'bundled_files.txt'), encoding='utf-8') as
     bundled = set(line.strip() for line in f if line.strip())
 
 all_files, versions = set(), []
+closed = set()              # encrypted files that nobody looked into
 for CATALOG in ('catalog.json', 'catalog2.json'):
     with open(os.path.join(ROOT, CATALOG), encoding='utf-8') as f:
         cat = json.load(f)
@@ -77,7 +85,7 @@ for CATALOG in ('catalog.json', 'catalog2.json'):
             err(f'{CATALOG}: the order of the books changed ({old_ids} became {ids})')
 
     seen_books, seen_files = set(), set()
-    new_files = []
+    new_files, encrypted, open_premium = [], set(), []
     for b in cat.get('books', []):
         bid = b.get('id')
         if not bid or bid in seen_books:
@@ -95,7 +103,8 @@ for CATALOG in ('catalog.json', 'catalog2.json'):
             for s in ch.get('sections', []):
                 if not s.get('parts'):
                     err(f'{bid}/{s.get("title")}: no parts')
-                for p in s.get('parts', []):
+                free = s.get('freeParts', b.get('freeParts')) or 0 if s.get('pro', b.get('pro')) else len(s.get('parts', []))
+                for number, p in enumerate(s.get('parts', [])):
                     name = p.get('file', '')
                     if not name or '/' in name or '..' in name:
                         err(f'{bid}: bad file name "{name}"')
@@ -112,7 +121,29 @@ for CATALOG in ('catalog.json', 'catalog2.json'):
                         err(f'missing file: files/{name}')
                         continue
                     new_files.append(name)
-                    text = open(path, encoding='utf-8', newline='').read()
+                    data = open(path, 'rb').read()
+                    key = re.search(r'_k([1-9]\d*)$', name)
+                    if data.startswith(MAGIC):
+                        encrypted.add(name)
+                        if CATALOG == 'catalog.json':
+                            err(f'files/{name}: is encrypted, only allowed in catalog2.json')
+                        if len(data) <= len(MAGIC) + 1 + 12 + 16 or not key or int(key.group(1)) != data[len(MAGIC)]:
+                            err(f'files/{name}: is damaged, or its name does not end with "_k" and the number of its key')
+                            continue
+                        copy = os.path.join(READABLE, name) if READABLE else ''
+                        if not os.path.isfile(copy):
+                            closed.add(name)
+                            continue
+                        data = open(copy, 'rb').read()
+                    elif key:
+                        err(f'files/{name}: the name says that it is encrypted, but it is not')
+                    elif number >= free:
+                        open_premium.append(name)
+                    try:
+                        text = data.decode('utf-8')
+                    except UnicodeDecodeError:
+                        err(f'files/{name}: is not a text file')
+                        continue
                     lines = text.split('\n')
                     if 'Start' not in text or 'End' not in text:
                         err(f'files/{name}: needs "Start" and "End" lines')
@@ -136,7 +167,10 @@ for CATALOG in ('catalog.json', 'catalog2.json'):
                             if not m or i < last and not m.group(3):
                                 err(f'files/{name}: line {i + 1} is not a move line: "{line}"')
 
-    print(f'{CATALOG} v{cat.get("version")}: {len(seen_books)} books, {len(seen_files)} parts, {len(new_files)} new files')
+    if encrypted:
+        for name in open_premium:
+            err(f'files/{name}: is a Premium game that everyone can read. Publish it with the AI program, which encrypts it')
+    print(f'{CATALOG} v{cat.get("version")}: {len(seen_books)} books, {len(seen_files)} parts, {len(new_files)} new files, {len(encrypted)} encrypted')
     all_files |= seen_files
     versions.append(cat.get('version'))
 
@@ -154,6 +188,9 @@ for name in sorted(all_files & set(old_files)):
 extra = sorted(set(os.listdir(os.path.join(ROOT, 'files'))) - all_files - {'README.md'})
 for name in extra:
     print(f'warning: files/{name} is not used in any catalog')
+
+if closed:
+    print(f'note: {len(closed)} encrypted files were not opened, because this folder has no key')
 
 if errors:
     print('\nERRORS:')
