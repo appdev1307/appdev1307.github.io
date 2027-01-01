@@ -7,17 +7,42 @@ Checks:
   - book ids unique, file names unique and safe (no "/" or "..")
   - every part file is either inside the app (tools/bundled_files.txt) or in files/
   - every file in files/ has "Start" and "End" and at least one move line
-  - version is a positive integer (bump it for every publish)
+  - every move line is written the way the app reads it, because a badly written move can crash the app
+    (it does not check that the moves are legal)
+  - version is a positive integer
+  - compared with the last commit: a changed catalog has a higher version, the books keep their order
+    (only books at the end may be added or removed), and a published file is not changed,
+    because phones never download the same file name again
   - catalog.json (app 1.4 and older) lists no file with a "FEN:" start position
   - catalog2.json (app 1.5 and later): "FEN:" lines are well formed, a file may then have no moves
 """
-import json, os, sys
+import hashlib, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 errors = []
 
 def err(msg):
     errors.append(msg)
+
+# "1. P2-5 M8.7", a move may be followed by (T) or (S); the last line may have only the first move.
+# The app splits the line at every single space.
+MOVE = r'(Tg|[XPMTSC])[1-9][-./][1-9]( \([TS]\))?'
+MOVE_LINE = re.compile(r'\d+\. ?%s( %s)?' % (MOVE, MOVE))
+
+def committed(path):
+    """The content of a file in this folder in the last commit, None when it was not there."""
+    r = subprocess.run(['git', 'show', 'HEAD:./' + path], cwd=ROOT, capture_output=True)
+    return None if r.returncode else r.stdout
+
+def committed_files():
+    """{file name: git's id of the content} of files/ in the last commit."""
+    r = subprocess.run(['git', 'ls-tree', '-z', 'HEAD', 'files/'], cwd=ROOT, capture_output=True)
+    out = {}
+    for line in r.stdout.decode('utf-8').split('\0') if r.returncode == 0 else []:
+        if line:
+            about, name = line.split('\t', 1)
+            out[name[len('files/'):]] = about.split()[2]
+    return out
 
 def fen_ok(fen):
     rows = fen.split(' ')[0].split('/')
@@ -40,6 +65,16 @@ for CATALOG in ('catalog.json', 'catalog2.json'):
 
     if not isinstance(cat.get('version'), int) or cat['version'] < 1:
         err(f'{CATALOG}: version must be a positive integer')
+
+    before = committed(CATALOG)
+    if before is not None:
+        before = json.loads(before.decode('utf-8'))
+        if cat != before and not cat.get('version', 0) > before['version']:
+            err(f'{CATALOG}: changed, so the version must be higher than {before["version"]}')
+        ids, old_ids = [b.get('id') for b in cat.get('books', [])], [b['id'] for b in before['books']]
+        n = min(len(ids), len(old_ids))
+        if ids[:n] != old_ids[:n]:
+            err(f'{CATALOG}: the order of the books changed ({old_ids} became {ids})')
 
     seen_books, seen_files = set(), set()
     new_files = []
@@ -77,7 +112,7 @@ for CATALOG in ('catalog.json', 'catalog2.json'):
                         err(f'missing file: files/{name}')
                         continue
                     new_files.append(name)
-                    text = open(path, encoding='utf-8').read()
+                    text = open(path, encoding='utf-8', newline='').read()
                     lines = text.split('\n')
                     if 'Start' not in text or 'End' not in text:
                         err(f'files/{name}: needs "Start" and "End" lines')
@@ -92,6 +127,14 @@ for CATALOG in ('catalog.json', 'catalog2.json'):
                             err(f'files/{name}: bad FEN "{fen}"')
                         if not moves and fen is None:
                             err(f'files/{name}: no moves between Start and End')
+                        if b2 is None:
+                            err(f'files/{name}: "End" must come after "Start"')
+                        last = max((i for i in range(a + 1, b2 or 0) if lines[i].strip()), default=0)
+                        for i in range(a + 1, last + 1):
+                            line = lines[i].strip(' \t')
+                            m = MOVE_LINE.fullmatch(line)
+                            if not m or i < last and not m.group(3):
+                                err(f'files/{name}: line {i + 1} is not a move line: "{line}"')
 
     print(f'{CATALOG} v{cat.get("version")}: {len(seen_books)} books, {len(seen_files)} parts, {len(new_files)} new files')
     all_files |= seen_files
@@ -99,6 +142,14 @@ for CATALOG in ('catalog.json', 'catalog2.json'):
 
 if versions[1] <= versions[0]:
     err('catalog2.json version must be higher than catalog.json version')
+
+old_files = committed_files()
+for name in sorted(all_files & set(old_files)):
+    path = os.path.join(ROOT, 'files', name)
+    if os.path.isfile(path):
+        data = open(path, 'rb').read()
+        if hashlib.sha1(b'blob %d\0' % len(data) + data).hexdigest() != old_files[name]:
+            err(f'files/{name}: a published file was changed. Give the corrected game a new file name')
 
 extra = sorted(set(os.listdir(os.path.join(ROOT, 'files'))) - all_files - {'README.md'})
 for name in extra:
