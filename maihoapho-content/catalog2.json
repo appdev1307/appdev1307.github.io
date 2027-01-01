@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "books": [
   {
    "id": "maihoapho",
@@ -5633,6 +5633,26 @@
        "parts": [
         {
          "file": "ttnt_420_doc_ho_ha_son_p1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vandauchonloc",
+   "title": "Ván đấu chọn lọc",
+   "treeLevel": 3,
+   "chapters": [
+    {
+     "title": "Nguồn: Mistboard.com (CC BY 4.0)",
+     "sections": [
+      {
+       "title": "Ván 1: Nguyễn Thành Bảo vs Quách Trung Cơ · Round 10",
+       "parts": [
+        {
+         "file": "vdcl_nguyen_thanh_bao_vs_quach_trung_co_round_10_ba9dfc"
         }
        ]
       }
