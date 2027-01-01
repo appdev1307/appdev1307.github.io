@@ -27,10 +27,11 @@ tools/check_catalog.py  validator - run before every publish
    (upper case = side that moves first, its home row is the last row).
 2. Edit `catalog2.json`, and `catalog.json` too if the new files have no `FEN:` line
    (keep the version of `catalog2.json` higher than the one of `catalog.json`):
-   - add parts / sections / chapters, or a new book **at the end of `books`** (never reorder or remove books),
+   - add parts / sections / chapters, or a new book **at the end of `books`** (never reorder books; only the last one may be removed),
+   - to correct a published game, give its file a **new name**: phones never download the same name again,
    - Pro: `"pro": true` + `"freeParts": N` on the book or on a section,
    - **increase `version` by 1**.
-3. Run `python3 tools/check_catalog.py` until it prints `OK`.
+3. Run `python3 tools/check_catalog.py` until it prints `OK`. Run it **before** you commit, because it compares with the last commit.
 4. Commit and push. GitHub Pages updates within a few minutes.
 
 When a new app build is released with content moved into the app bundle,
